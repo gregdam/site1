@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Mini Shop - Accueil</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #eaeded;
+}
+
+/* HEADER */
+header {
+  background: #131921;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 20px;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  color: #ff9900;
+}
+
+.search {
+  flex: 1;
+  display: flex;
+  margin: 0 20px;
+}
+
+.search input {
+  width: 100%;
+  padding: 10px;
+  border: none;
+}
+
+.search button {
+  background: #febd69;
+  border: none;
+  padding: 10px 15px;
+  cursor: pointer;
+}
+
+.nav {
+  display: flex;
+  gap: 15px;
+  font-size: 14px;
+}
+
+/* HERO */
+.hero {
+  background: url('https://images.unsplash.com/photo-1607082349566-187342175e2f') center/cover;
+  height: 250px;
+  display: flex;
+  align-items: flex-end;
+  padding: 20px;
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+/* PRODUCTS GRID */
+.container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+  padding: 20px;
+}
+
+.card {
+  background: white;
+  padding: 15px;
+  border-radius: 5px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  margin-bottom: 10px;
+}
+
+.price {
+  color: #B12704;
+  font-weight: bold;
+}
+
+/* FOOTER */
+footer {
+  background: #232f3e;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 20px;
+  font-size: 14px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">MiniShop</div>
+
+  <div class="search">
+    <input type="text" placeholder="Rechercher un produit...">
+    <button>🔍</button>
+  </div>
+
+  <div class="nav">
+    <div>Compte</div>
+    <div>Commandes</div>
+    <div>Panier 🛒</div>
+  </div>
+</header>
+
+<div class="hero">
+  Les meilleures offres du jour
+</div>
+
+<section class="container">
+
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8" />
+    <h3>Smartphone</h3>
+    <p class="price">499€</p>
+  </div>
+
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1511385348-a52b4a160dc2" />
+    <h3>Casque audio</h3>
+    <p class="price">89€</p>
+  </div>
+
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30" />
+    <h3>Montre connectée</h3>
+    <p class="price">199€</p>
+  </div>
+
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1587829741301-dc798b83add3" />
+    <h3>Laptop</h3>
+    <p class="price">999€</p>
+  </div>
+
+</section>
+
+<footer>
+  © 2026 MiniShop - Démo HTML/CSS
+</footer>
+
+</body>
+</html>
